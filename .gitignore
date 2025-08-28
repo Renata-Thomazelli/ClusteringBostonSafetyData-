@@ -1,0 +1,12 @@
+# Ignorar pastas locais
+documents/
+videos/
+notebooks/backups/
+
+# Arquivos de sistema do Windows
+desktop.ini
+
+# Arquivos temporários
+*.pyc
+__pycache__/
+
